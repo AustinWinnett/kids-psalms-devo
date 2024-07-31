@@ -1,0 +1,7 @@
+{
+  "__file": "wp_block",
+  "title": "Pull Quote Block",
+  "content": "<!-- wp:quote -->\n<blockquote class=\"wp-block-quote wp-block-pull-quote ll-wp-block\"><!-- wp:paragraph -->\n<p></p>\n<!-- /wp:paragraph --></blockquote>\n<!-- /wp:quote -->",
+  "syncStatus": "unsynced",
+  "categories": ["desk-dog-development-blocks"]
+}

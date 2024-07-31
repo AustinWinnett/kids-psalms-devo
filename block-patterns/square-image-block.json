@@ -1,0 +1,7 @@
+{
+  "__file": "wp_block",
+  "title": "Square Image Block",
+  "content": "<!-- wp:image {\"aspectRatio\":\"1\",\"scale\":\"cover\"} -->\n<figure class=\"wp-block-image wp-block-square-image ll-wp-block\"><img alt=\"\" style=\"aspect-ratio:1;object-fit:cover\"/></figure>\n<!-- /wp:image -->",
+  "syncStatus": "unsynced",
+  "categories": ["desk-dog-development-blocks"]
+}

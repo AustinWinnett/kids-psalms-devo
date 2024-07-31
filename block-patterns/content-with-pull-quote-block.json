@@ -1,0 +1,7 @@
+{
+  "__file": "wp_block",
+  "title": "Content with Pull Quote Block",
+  "content": "<!-- wp:columns {\"verticalAlignment\":null,\"className\":\"wp-block-content-with-pull-quote ll-wp-block\"} -->\n<div class=\"wp-block-columns wp-block-content-with-pull-quote ll-wp-block\"><!-- wp:column {\"verticalAlignment\":\"top\"} -->\n<div class=\"wp-block-column is-vertically-aligned-top\"><!-- wp:paragraph -->\n<p></p>\n<!-- /wp:paragraph --></div>\n<!-- /wp:column -->\n\n<!-- wp:column {\"verticalAlignment\":\"top\"} -->\n<div class=\"wp-block-column is-vertically-aligned-top\"><!-- wp:quote -->\n<blockquote class=\"wp-block-quote\"><!-- wp:paragraph -->\n<p></p>\n<!-- /wp:paragraph --></blockquote>\n<!-- /wp:quote --></div>\n<!-- /wp:column --></div>\n<!-- /wp:columns -->",
+  "syncStatus": "unsynced",
+  "categories": ["desk-dog-development-blocks"]
+}

@@ -1,0 +1,11 @@
+/**
+ * Hero Banner Styles
+ * ----------------------------------------------------------------------------
+ *
+ * About the module
+ *
+ */
+
+.hero-banner {
+  min-height: calc( 100vh - var(--topOffset) );
+}

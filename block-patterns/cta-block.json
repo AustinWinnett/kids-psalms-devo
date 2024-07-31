@@ -1,0 +1,7 @@
+{
+  "__file": "wp_block",
+  "title": "CTA Block",
+  "content": "<!-- wp:columns {\"verticalAlignment\":null} -->\n<div class=\"wp-block-columns wp-block-cta ll-wp-block\"><!-- wp:column -->\n<div class=\"wp-block-column wp-block-cta__heading-column\"><!-- wp:heading {\"className\":\"wp-block-cta__heading\"} -->\n<h2 class=\"wp-block-heading wp-block-cta__heading\">Sign Up for Our Newsletter</h2>\n<!-- /wp:heading --></div>\n<!-- /wp:column -->\n\n<!-- wp:column {\"verticalAlignment\":\"bottom\"} -->\n<div class=\"wp-block-column is-vertically-aligned-bottom wp-block-cta__link-column\"><!-- wp:paragraph {\"align\":\"right\",\"className\":\"wp-block-cta__link\"} -->\n<p class=\"has-text-align-right\"><a href=\"http://base-theme.local/news-updates/\" class=\"wp-block-cta__link\" data-type=\"page\" data-id=\"93\">Sign Up</a></p>\n<!-- /wp:paragraph --></div>\n<!-- /wp:column --></div>\n<!-- /wp:columns -->",
+  "syncStatus": "unsynced",
+  "categories": ["desk-dog-development-blocks"]
+}

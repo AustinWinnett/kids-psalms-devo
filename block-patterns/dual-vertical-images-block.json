@@ -1,0 +1,7 @@
+{
+  "__file": "wp_block",
+  "title": "Dual Vertical Images Block",
+  "content": "<!-- wp:columns -->\n<div class=\"wp-block-columns wp-block-dual-vertical-images ll-wp-block\"><!-- wp:column -->\n<div class=\"wp-block-column\"><!-- wp:image {\"aspectRatio\":\"3/4\",\"scale\":\"cover\"} -->\n<figure class=\"wp-block-image\"><img alt=\"\" style=\"aspect-ratio:3/4;object-fit:cover\"/></figure>\n<!-- /wp:image --></div>\n<!-- /wp:column -->\n\n<!-- wp:column -->\n<div class=\"wp-block-column\"><!-- wp:image {\"aspectRatio\":\"3/4\",\"scale\":\"cover\"} -->\n<figure class=\"wp-block-image\"><img alt=\"\" style=\"aspect-ratio:3/4;object-fit:cover\"/></figure>\n<!-- /wp:image --></div>\n<!-- /wp:column --></div>\n<!-- /wp:columns -->",
+  "syncStatus": "unsynced",
+  "categories": ["desk-dog-development-blocks"]
+}

@@ -1,0 +1,7 @@
+{
+  "__file": "wp_block",
+  "title": "Click to Play Block",
+  "content": "<!-- wp:image {\"aspectRatio\":\"16/9\",\"scale\":\"cover\"} -->\n<figure class=\"wp-block-image wp-block-click-to-play ll-wp-block\"><img alt=\"\" style=\"aspect-ratio:16/9;object-fit:cover\"/></figure>\n<!-- /wp:image -->",
+  "syncStatus": "unsynced",
+  "categories": ["desk-dog-development-blocks"]
+}

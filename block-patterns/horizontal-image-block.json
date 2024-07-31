@@ -1,0 +1,7 @@
+{
+  "__file": "wp_block",
+  "title": "Horizontal Image Block",
+  "content": "<!-- wp:image {\"aspectRatio\":\"4/3\",\"scale\":\"cover\"} -->\n<figure class=\"wp-block-image wp-block-horizontal-image ll-wp-block\"><img alt=\"\" style=\"aspect-ratio:4/3;object-fit:cover\"/></figure>\n<!-- /wp:image -->",
+  "syncStatus": "unsynced",
+  "categories": ["desk-dog-development-blocks"]
+}
