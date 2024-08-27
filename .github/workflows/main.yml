@@ -37,4 +37,4 @@ jobs:
           password: ${{ secrets.SFTP_PASSWORD }}
           localDir: '.'  # Update this if your minified files are in a specific directory
           remoteDir: ${{ secrets.SFTP_PATH }}
-          exclude: '/node_modules'
+          exclude: 'node_modules/,.github/,.vscode/'
