@@ -13,7 +13,7 @@
   }
 }
 
-.gform_wrapper.gravity-theme .form-skin {
+.forminator-custom-form {
   /*
   * --form-spacing-cols will effect both the grid column spacing and spacing between complex fields
   * --form-spacing-rows will effect both the grid row spacing and spacing between complex fields
@@ -35,15 +35,11 @@
   textarea {
     display: block;
     width: 100%;
-    @apply p-4 duration-150 bg-white border border-current rounded-sm;
-
-    &:hover:not(:focus) {
-      filter: drop-shadow(0px 0px 5px rgba(68, 62, 81, 0.32));
-    }
+    @apply p-4 duration-150 bg-white border border-brand-primary;
 
     &:focus {
       outline: none;
-      @apply shadow-form-focus shadow-form-focus/25;
+      border-color: theme(colors.brand.secondary);
     }
 
     &::placeholder {
@@ -56,27 +52,21 @@
    */
   select {
     appearance: none;
+    background-image: url('../img/chevron-down.svg');
+    background-size: 14px;
+    background-position: 98% center;
+    background-repeat: no-repeat;
+    padding-right: 40px;
 
     &.placeholder-selected {
       @apply text-form-placeholder;
     }
   }
 
-  select::-ms-expand {
-    display: none;
-  }
-
-  .ginput_container_select {
-    position: relative;
-  }
-
-  .select-dropdown-arrow {
-    position: absolute;
-    top: 50%;
-    right: 1em;
-    transform: translateY(-50%);
-    font-size: 1em;
-    z-index: 1;
+  .forminator-error-message {
+    display: block;
+    margin-top: theme(spacing.2);
+    color: theme(colors.form.error);
   }
 
   textarea {
@@ -85,18 +75,23 @@
     @apply py-3;
   }
 
-  .gfield_label {
-    @apply block text-sm text-form-placeholder mb-2.5;
+  .forminator-label {
+    @apply block text-sm text-brand-dark-gray mb-2.5;
   }
 
   .gfield_description {
     @apply text-sm mt-1.5 text-form-description;
   }
 
-  .gfield_checkbox,
-  .gfield_radio {
-    .gchoice:not(:last-child) {
-      @apply mb-1;
+  .forminator-radio,
+  .forminator-checkbox {
+    display: block;
+    margin-bottom: theme(spacing.3);
+
+    input {
+      position: relative;
+      top: 1px;
+      margin-right: theme(spacing.2);
     }
   }
 
@@ -226,56 +221,12 @@
     }
   }
 
-  .ginput_container_consent {
-    input {
-      @apply sr-only;
-    }
 
-    label {
-      @apply relative flex items-center;
-      padding-left: 84px;
-      min-height: 40px;
-
-      &::before {
-        content: '';
-        width: 72px;
-        height: 40px;
-        @apply absolute top-0 left-0 block duration-150 rounded-full bg-form-toggle-unchecked;
-        box-shadow: inset 0px 0px 11px -6px rgba(0,0,0,0.75);
-      }
-
-      &::after {
-        content: '';
-        position: absolute;
-        @apply absolute w-8 h-8 duration-150 bg-white rounded-full top-1 left-1;
-        box-shadow: 2px 5.5px 5px -3px rgba(0, 0, 0, 0.2);
-      }
-    }
-
-    input:checked ~ label {
-      &::before {
-        @apply bg-form-toggle-checked;
-      }
-
-      &::after {
-        transform: translateX(100%);
-      }
-    }
+  .forminator-button-submit {
+    @extend .btn;
+    transition: 0.15s ease;
   }
 
-  .gform_footer {
-    @apply mt-8;
-
-    button[type="submit"] {
-      @apply inline-block py-3.5 px-8 rounded-full bg-button text-white duration-150;
-
-      &:hover,
-      &:focus,
-      &:active {
-        @apply bg-button-hover;
-      }
-    }
-  }
 
   .gform_fields {
     column-gap: var(--form-spacing-cols);

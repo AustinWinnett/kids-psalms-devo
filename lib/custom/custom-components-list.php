@@ -1,6 +1,21 @@
 <?php
 function ddd_get_component_pages() {
 return [
+'Form Content',
+'Full Page Left Right',
+'Links List',
+'Books Grid',
+'Locations Grid',
+'Events Grid',
+'Articles Grid',
+'Team Grid',
+'Scripture Callout',
+'CTA',
+'Icon Grid',
+'Page Banner',
+'Content Accordion',
+'Content Accordion',
+'Content Accordion',
 'Global Component',
 'Image Grid',
 'Image Content Cards',

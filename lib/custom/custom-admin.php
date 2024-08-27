@@ -89,7 +89,7 @@ function ddd_dashboard_help() {
   <hr>
   <strong>Desk Dog Development</strong><br />
   <a href="mailto:austinjwinnett@gmail.com">austinjwinnett@gmail.com</a><br />
-  816.298.7018
+  913.314.8202
   <?php
 }
 
@@ -207,32 +207,6 @@ function get_icon_list( $file='symbol-defs.svg' ) {
   }
   sort($icons);
   return $icons;
-}
-
-// Populate select with available gravity forms, shows form name, outputs form id
-// Usage: Field Type: Select, Field Name containing "form_id"
-add_filter('acf/load_field/type=select', 'ddd_gravity_form_type_select', 99);
-function ddd_gravity_form_type_select($field) {
-  global $post;
-  if ( !is_admin() || !class_exists( 'RGFormsModel' ) ) {
-    return $field;
-  }
-
-  if ( strpos( $field['name'], 'form_id' ) !== false ) {
-
-    //empty out choices just in case
-    $field['choices'] = array();
-
-    $forms = RGFormsModel::get_forms( null, 'title' );
-
-    if ( $forms ) {
-      foreach ($forms as $key => $form) {
-        $field['choices'][$form->id] = $form->title;
-      };
-    }
-
-  }
-  return $field;
 }
 
 // Output visual icon selector

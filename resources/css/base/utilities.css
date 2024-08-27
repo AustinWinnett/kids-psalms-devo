@@ -145,3 +145,23 @@ figure, img {
 .h-screen--reduced {
   height: calc(100vh - var(--topOffset));
 }
+
+.tag {
+  display: inline-block;
+  padding: theme(spacing.1) theme(spacing.3);
+  font-size: 0.875rem;
+  line-height: 1.25rem;
+  letter-spacing: theme(letterSpacing.wider);
+  text-transform: uppercase;
+  border-radius: 2px;
+  background-color: theme(colors.brand.secondary);
+  color: theme(colors.brand.dark-gray);
+}
+
+.lc-calendar-month {
+  margin-top: theme(spacing.6);
+
+  @screen lg {
+    margin-top: 0;
+  }
+}

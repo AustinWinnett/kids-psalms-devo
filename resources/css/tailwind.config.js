@@ -8,6 +8,7 @@ module.exports = {
     './index.php',
     './base.php',
     './404.php',
+    './single-ddd_team.php',
     /*
      * Include files that have css classes that need to be rendered
      * Files and folders that don't exist should not be included
@@ -51,9 +52,10 @@ module.exports = {
       white: '#fff',
       brand: {
         'highlight': '#DDDDD',
-        'primary': '#5FB0C8',
-        'light-gray': '#BEBEBE',
-        'dark-gray': '#443E51',
+        'primary': '#51695C',
+        'secondary': '#E3C567',
+        'light-gray': '#F3F3F3', // #e6e6e6
+        'dark-gray': '#34252F',
         'scrim': 'rgba(0,0,0,0.8)', // you can use bg-black and bg-opacity-80 as an alternative to a custom scrim color
         'overlay': 'rgba(255,255,255,0.35)', // you can use bg-white and bg-opacity-35 as an alternative to a custom overlay color
       },
@@ -71,7 +73,7 @@ module.exports = {
       form: {
         'placeholder': '#777777',
         'description': '#9C9C9C',
-        'error': '#FF5454',
+        'error': '#bd3d3d',
         'focus': '#5A56F9',
         'radio-button-unchecked': '#4B4DED',
         'radio-button-checked': '#0500D7',
@@ -85,7 +87,16 @@ module.exports = {
     },
     fontFamily: {
       sans: [
+        'Poppins',
         'sans-serif',
+        '"Apple Color Emoji"',
+        '"Segoe UI Emoji"',
+        '"Segoe UI Symbol"',
+        '"Noto Color Emoji"',
+      ],
+      serif: [
+        'Lora',
+        'serif',
         '"Apple Color Emoji"',
         '"Segoe UI Emoji"',
         '"Segoe UI Symbol"',
@@ -93,6 +104,7 @@ module.exports = {
       ]
     },
     fontSize: {
+      xxs: 10 / 16 + 'rem',
       xs: 12 / 16 + 'rem',
       sm: 14 / 16 + 'rem',
       base: 16 / 16 + 'rem',
@@ -102,10 +114,11 @@ module.exports = {
       '3xl': 32 / 16 + 'rem',
       '4xl': 40 / 16 + 'rem',
       '5xl': 48 / 16 + 'rem',
-      '6xl': 64 / 16 + 'rem',
+      '6xl': 56 / 16 + 'rem',
       '7xl': 80 / 16 + 'rem',
       '8xl': 96 / 16 + 'rem',
-    },    lineHeight: {
+    },
+    lineHeight: {
       none: '1',
       tight: '1.25',
       snug: '1.375',

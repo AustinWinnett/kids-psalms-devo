@@ -10,6 +10,14 @@ body:not(.component-preview) {
   &.is-blog-categories-open {
     overflow: hidden;
   }
+
+  &.is-open {
+    overflow: hidden;
+
+    @screen lg {
+      overflow: unset;
+    }
+  }
 }
 
 @media screen and (max-width: 600px) {

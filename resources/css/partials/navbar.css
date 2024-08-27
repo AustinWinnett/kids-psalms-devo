@@ -12,6 +12,7 @@
   height: var(--navbarHeight);
   @apply bg-white;
   z-index: 90;
+  box-shadow: 0px 4px 12px 0px rgba(68, 68, 68, 0.10);
 
   /*
    * quality of life enhancement for logged in admins
@@ -91,3 +92,55 @@
   }
 }
 
+.primary-nav {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  width: 100%;
+  height: calc(100dvh - var(--topOffset));
+  overflow: auto;
+  background-color: white;
+  padding: theme(spacing.5);
+
+  @screen lg {
+    position: unset;
+    top: auto;
+    left: auto;
+    background-color: transparent;
+    padding: 0;
+    width: auto;
+    height: auto;
+    overflow: unset;
+  }
+
+  .nav-btn a {
+    display: inline-block;
+    padding: theme(spacing.2) theme(spacing.4);
+    background-color: theme(colors.brand.secondary);
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: theme(letterSpacing.wider);
+    font-size: 0.875rem;
+    border: 2px solid theme(colors.brand.secondary);
+    font-family: theme(fontFamily.sans);
+    text-align: center;
+    width: 100%;
+    max-width: 250px;
+    margin-top: theme(spacing.5);
+
+    @screen lg {
+      width: auto;
+      margin-top: 0;
+    }
+
+    &:hover {
+      background-color: transparent;
+    }
+  }
+
+  .dropdown-menu {
+    @screen lg {
+      box-shadow: 0px 4px 12px 0px rgba(68, 68, 68, 0.10);
+    }
+  }
+}

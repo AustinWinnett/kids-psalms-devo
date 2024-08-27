@@ -1,0 +1,51 @@
+/**
+ * Full Page Left Right Styles
+ * ----------------------------------------------------------------------------
+ *
+ * About the module
+ *
+ */
+
+.full-page-left-right {
+  .image-wrapper {
+    position: relative;
+
+    @screen lg {
+      position: absolute;
+      top: 0;
+      left: 50%;
+      width: 50%;
+      height: 100%;
+    }
+
+    &.image-content {
+      left: 0;
+    }
+
+    &::before {
+      content: '';
+      display: block;
+      padding-top: 100%;
+
+      @screen lg {
+        display: none;
+      }
+    }
+  }
+
+  .alignment-container {
+    @apply flex justify-center items-center;
+
+    &::before {
+      @screen lg {
+        content: '';
+        display: block;
+        min-height: calc( 100vh - $navbarheight );
+      }
+    }
+
+    .container {
+      @apply flex-initial w-full;
+    }
+  }
+}

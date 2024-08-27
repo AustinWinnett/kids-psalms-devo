@@ -18,7 +18,8 @@
             },
             "documentation_notes": "",
             "placement": "top",
-            "endpoint": 0
+            "endpoint": 0,
+            "selected": 0
         },
         {
             "key": "field_632467958de74",
@@ -132,7 +133,8 @@
             },
             "documentation_notes": "",
             "placement": "top",
-            "endpoint": 0
+            "endpoint": 0,
+            "selected": 0
         },
         {
             "key": "field_65c44b96d00af",
@@ -294,7 +296,8 @@
             },
             "documentation_notes": "",
             "placement": "top",
-            "endpoint": 0
+            "endpoint": 0,
+            "selected": 0
         },
         {
             "key": "field_6392419652a0e",
@@ -316,6 +319,32 @@
             "ui": 0,
             "ui_on_text": "",
             "ui_off_text": ""
+        },
+        {
+            "key": "field_66acd5724312e",
+            "label": "Content Type",
+            "name": "content_grid_content_type",
+            "aria-label": "",
+            "type": "select",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "choices": {
+                "standard": "Standard",
+                "custom": "Custom"
+            },
+            "default_value": false,
+            "return_format": "value",
+            "multiple": 0,
+            "allow_null": 0,
+            "ui": 0,
+            "ajax": 0,
+            "placeholder": ""
         },
         {
             "key": "field_63923f0aef016",
@@ -444,6 +473,37 @@
                     "parent_repeater": "field_632467808de72"
                 },
                 {
+                    "key": "field_66acd5a74312f",
+                    "label": "Heading",
+                    "name": "heading",
+                    "aria-label": "",
+                    "type": "clone",
+                    "instructions": "",
+                    "required": 0,
+                    "conditional_logic": [
+                        [
+                            {
+                                "field": "field_66acd5724312e",
+                                "operator": "==",
+                                "value": "standard"
+                            }
+                        ]
+                    ],
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "clone": [
+                        "group_5f592cd62e1bc"
+                    ],
+                    "display": "group",
+                    "layout": "block",
+                    "prefix_label": 0,
+                    "prefix_name": 0,
+                    "parent_repeater": "field_632467808de72"
+                },
+                {
                     "key": "field_6324678f8de73",
                     "label": "Content",
                     "name": "content",
@@ -462,6 +522,31 @@
                     "toolbar": "full",
                     "media_upload": 1,
                     "delay": 0,
+                    "parent_repeater": "field_632467808de72"
+                },
+                {
+                    "key": "field_66acd5ba43130",
+                    "label": "Link",
+                    "name": "link",
+                    "aria-label": "",
+                    "type": "link",
+                    "instructions": "",
+                    "required": 0,
+                    "conditional_logic": [
+                        [
+                            {
+                                "field": "field_66acd5724312e",
+                                "operator": "==",
+                                "value": "standard"
+                            }
+                        ]
+                    ],
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "return_format": "array",
                     "parent_repeater": "field_632467808de72"
                 }
             ]
@@ -482,7 +567,8 @@
             },
             "documentation_notes": "",
             "placement": "top",
-            "endpoint": 0
+            "endpoint": 0,
+            "selected": 0
         },
         {
             "key": "field_639335c17e6fb",
@@ -705,7 +791,6 @@
                 "class": "",
                 "id": ""
             },
-            "documentation_notes": "",
             "choices": {
                 "12": "48px",
                 "14": "56px",
@@ -715,7 +800,7 @@
                 "24": "96px",
                 "32": "128px"
             },
-            "default_value": 24,
+            "default_value": 16,
             "return_format": "value",
             "multiple": 0,
             "allow_null": 0,
@@ -743,36 +828,6 @@
             "ui": 0,
             "ui_on_text": "",
             "ui_off_text": ""
-        },
-        {
-            "key": "field_647a2234b9975",
-            "label": "Categories",
-            "name": "categories",
-            "aria-label": "",
-            "type": "relationship",
-            "instructions": "",
-            "required": 0,
-            "conditional_logic": 0,
-            "wrapper": {
-                "width": "",
-                "class": "",
-                "id": ""
-            },
-            "documentation_notes": "",
-            "post_type": [
-                "ddd_service"
-            ],
-            "post_status": "",
-            "taxonomy": "",
-            "filters": [
-                "search",
-                "taxonomy"
-            ],
-            "return_format": "object",
-            "min": "",
-            "max": "",
-            "elements": "",
-            "bidirectional_target": []
         }
     ],
     "location": [
@@ -793,6 +848,6 @@
     "active": false,
     "description": "",
     "show_in_rest": 0,
-    "add_to_components": 0,
-    "modified": 1721749910
+    "add_to_components": 1,
+    "modified": 1722624969
 }

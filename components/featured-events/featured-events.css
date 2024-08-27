@@ -1,0 +1,164 @@
+/**
+ * Events Grid Styles
+ * ----------------------------------------------------------------------------
+ *
+ * About the module
+ *
+ */
+
+.featured-events {
+
+}
+
+.mec-event-list-minimal .mec-event-article,
+.mec-event-list-modern .mec-event-article {
+  border: none;
+  background-color: white;
+  margin-bottom: theme(spacing.5);
+  padding: 0;
+
+  &:last-child {
+    margin-bottom: 0;
+  }
+
+  .col-md-2.col-sm-2 {
+    top: 0;
+    height: 100%;
+    border-bottom: 1px solid theme(colors.gray.400);
+    background-color: theme(colors.brand.light-gray);
+
+    @screen md {
+      border-bottom: none;
+      border-right: 1px solid theme(colors.gray.400);
+    }
+  }
+
+  .col-md-6.col-sm-6 {
+    padding-top: 24px;
+    padding-bottom: 24px;
+
+    @screen md {
+      padding: 24px 195px 24px 250px;
+    }
+  }
+
+  .col-md-4.col-sm-4.mec-btn-wrapper {
+    padding: 0;
+
+    @screen md {
+      top: 32px;
+    }
+  }
+
+  .mec-event-title {
+    @extend .hdg-3;
+    font-weight: 400;
+    text-transform: none;
+    letter-spacing: 0;
+    margin-bottom: 4px;
+
+    a:hover {
+      text-decoration: underline;
+    }
+  }
+
+  .mec-event-sharing {
+    display: none;
+  }
+
+  .mec-sl-folder {
+    display: none;
+  }
+
+  .mec-categories-wrapper {
+    margin-top: 16px;
+  }
+
+  .mec-categories {
+    .mec-category {
+      @extend .tag;
+
+      a {
+        color: theme(colors.brand.dark-gray);
+        font-weight: 400;
+
+        &:hover {
+          color: theme(colors.brand.dark-gray);
+        }
+      }
+    }
+  }
+
+  .mec-booking-button {
+    @extend .btn-secondary;
+    border: none;
+    border-top: 1px solid theme(colors.gray.400);
+    background-color: theme(colors.brand.light-gray);
+    box-shadow: none;
+    width: 100%;
+    text-align: center;
+    font-size: 0;
+    line-height: 0;
+
+    &::after {
+      content: 'Learn More';
+      font-size: 0.875rem;
+      line-height: 1.4;
+    }
+
+    @screen md {
+      width: auto;
+      margin-right: 32px;
+      background-color: transparent;
+      border-left: 2px solid theme(colors.brand.secondary);
+      border-top: none;
+      border-right: none;
+      border-bottom: none;
+    }
+
+    &:hover {
+      background-color: transparent;
+      border-color: theme(colors.brand.secondary);
+      color: theme(colors.brand.dark-gray);
+    }
+  }
+
+  .event-color {
+    display: none;
+  }
+
+  .mec-event-date {
+    @screen md {
+      position: absolute;
+      top: 46%;
+      transform: translateY(-50%);
+      width: 100%;
+    }
+
+    .event-f,
+    .event-d {
+      display: block;
+      text-align: center;
+    }
+
+    .event-f {
+      @extend .hdg-5;
+      font-weight: 400;
+      color: theme(colors.brand.dark-gray);
+      text-transform: none;
+      letter-spacing: 0;
+    }
+
+    .event-d.mec-color {
+      padding-top: 0;
+      color: theme(colors.brand.dark-gray);
+      font-size: 2rem;
+      font-weight: 400;
+    }
+
+    .event-da {
+      display: none;
+    }
+  }
+
+}

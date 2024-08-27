@@ -32,6 +32,14 @@
         },
       } );
 
+      $( '.js-init-content' ).magnificPopup( {
+        type: 'inline',
+        mainClass: 'mfp-fade',
+        removalDelay: 160,
+        preloader: false,
+        fixedContentPos: false,
+      } );
+
       function handleMobileChange( event ) {
         /*
          * Remove any inline display values when the screen changes

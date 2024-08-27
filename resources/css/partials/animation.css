@@ -3,7 +3,7 @@
   opacity: 0;
   transform: translate3d(0,25px,0);
   will-change: transform, opacity;
-  transition: 0.25s ease;
+  transition: 1s ease;
 
   &.js-animated {
     opacity: 1;

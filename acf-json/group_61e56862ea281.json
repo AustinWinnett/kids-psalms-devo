@@ -18,7 +18,8 @@
             },
             "documentation_notes": "",
             "placement": "top",
-            "endpoint": 0
+            "endpoint": 0,
+            "selected": 0
         },
         {
             "key": "field_6393605f8d4b0",
@@ -201,7 +202,8 @@
             },
             "documentation_notes": "",
             "placement": "top",
-            "endpoint": 0
+            "endpoint": 0,
+            "selected": 0
         },
         {
             "key": "field_61e56862ec2da",
@@ -269,13 +271,12 @@
                 "class": "",
                 "id": ""
             },
-            "documentation_notes": "",
             "choices": {
                 "default": "Default",
                 "narrow": "Narrow",
                 "narrow-content": "Narrow Content"
             },
-            "default_value": false,
+            "default_value": "narrow",
             "return_format": "value",
             "multiple": 0,
             "allow_null": 0,
@@ -297,7 +298,6 @@
                 "class": "",
                 "id": ""
             },
-            "documentation_notes": "",
             "choices": {
                 "12": "48px",
                 "14": "56px",
@@ -307,7 +307,7 @@
                 "24": "96px",
                 "32": "128px"
             },
-            "default_value": 24,
+            "default_value": 16,
             "return_format": "value",
             "multiple": 0,
             "allow_null": 0,
@@ -331,7 +331,8 @@
             },
             "documentation_notes": "",
             "placement": "top",
-            "endpoint": 0
+            "endpoint": 0,
+            "selected": 0
         },
         {
             "key": "field_63937445da20b",
@@ -536,9 +537,9 @@
     "location": [
         [
             {
-                "param": "component",
+                "param": "post_type",
                 "operator": "==",
-                "value": "left-right"
+                "value": "post"
             }
         ]
     ],
@@ -551,5 +552,6 @@
     "active": true,
     "description": "",
     "show_in_rest": 0,
-    "modified": 1670862972
+    "add_to_components": 1,
+    "modified": 1722624954
 }

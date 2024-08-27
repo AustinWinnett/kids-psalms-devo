@@ -1,0 +1,90 @@
+/**
+ * Events Styles
+ * ----------------------------------------------------------------------------
+ *
+ * About the pages
+ *
+ */
+
+.lc-archive {
+  padding-top: theme(spacing.16);
+  padding-bottom: theme(spacing.16);
+}
+
+.lc-archive__intro--calendar {
+  margin-bottom: theme(spacing.8);
+}
+
+.lc-title--lg {
+  font-family: theme(fontFamily.sans);
+  font-size: theme(fontSize.xl);
+  font-weight: 400;
+}
+
+.lc-title--sm {
+  @extend .hdg-6;
+}
+
+.lc-button {
+  @extend .btn;
+  border-radius: 0;
+  color: theme(colors.brand.dark-gray);
+
+  &:hover {
+    color: theme(colors.brand.dark-gray);
+  }
+}
+
+.lc-calendar-nav-item {
+  @extend .btn-chevron;
+  color: theme(colors.brand.dark-gray);
+}
+
+.lc-calendar-nav-back {
+  justify-content: flex-start;
+
+  @screen lg {
+    width: 150px;
+  }
+}
+
+.lc-calendar-nav-next {
+  @screen lg {
+    width: 150px;
+    text-align: right;
+  }
+}
+
+.lc-calendar.lc-calendar--1 .lc-calendar-day-inner.lc-is-active::before {
+  background-color: theme(colors.brand.primary);
+}
+
+.lc-calendar-event-date .lc-calendar-event-date__info .icon {
+  color: theme(colors.brand.primary);
+}
+
+.lc-calendar-event-date .lc-calendar-event-date__title {
+  font-size: theme(fontSize.xl);
+  font-weight: 400;
+  font-family: theme(fontFamily.serif);
+  line-height: 1.25;
+}
+
+.lc-single__content-col .lc-single__info,
+.lc-single__sidebar-col .lc-single__sidebar-box {
+  background-color: theme(colors.brand.light-gray);
+}
+
+.lc-single__info-label .icon,
+.lc-single__organizer-info li .icon {
+  color: theme(colors.brand.primary);
+}
+
+.lc-single__title {
+  @extend .hdg-2;
+  font-weight: 400;
+}
+
+.lc-breadcrumbs li:last-child {
+  color: theme(colors.brand.dark-gray);
+}

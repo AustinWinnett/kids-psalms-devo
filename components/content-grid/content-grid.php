@@ -115,10 +115,10 @@ if ( $component_data['columns'] == '1' ) {
       <div class="col w-full <?php echo $component_data['narrow'] == true && $component_data['columns'] !== '1' ? 'xl:w-10/12' : ''; ?>">
         <div class="row -mb-8 js-fade-group <?php echo $component_data['columns'] == '1' ? 'justify-center' : ''; ?>">
           <?php if (!empty($component_data['intro_content'])) : ?>
-            <div class="col w-full mb-8">
+            <div class="w-full mb-8 col">
               <div class="wysiwyg">
                 <?php if ( !empty( $component_data['intro_content_add_icon'] ) ) : ?>
-                  <svg class="block icon icon-<?php echo $component_data['intro_content_icon']['svg_icon']; ?> <?php echo !empty( $component_data['intro_content_center_icon'] ) ? 'mx-auto' : ''; ?> <?php echo $component_data['intro_content_icon_size']; ?> <?php echo intval( $component_data['icon_size'] ) > 14 ? 'mb-10' : 'mb-8'; ?>"><use xlink:href="#icon-<?php echo $component_data['intro_content_icon']['svg_icon']; ?>"></use></svg>
+                  <svg class="block icon icon-<?php echo $component_data['intro_content_icon']['svg_icon']; ?> <?php echo !empty( $component_data['intro_content_center_icon'] ) ? 'mx-auto' : ''; ?> <?php echo $component_data['intro_content_icon_size']; ?> <?php echo intval( $component_data['icon_size'] ) > 14 ? 'mb-10' : 'mb-5'; ?>"><use xlink:href="#icon-<?php echo $component_data['intro_content_icon']['svg_icon']; ?>"></use></svg>
                 <?php endif; ?>
 
                 <?php echo format_text( $component_data['intro_content'] ); ?>
@@ -127,14 +127,24 @@ if ( $component_data['columns'] == '1' ) {
           <?php endif; ?>
           <?php if ( !empty( $component_data['items'] ) ) : ?>
             <?php foreach ( $component_data['items'] as $key => $item ) : ?>
-              <div class="col w-full <?php echo $column_size; ?> mb-8">
-                <div class="wysiwyg">
+              <div class="col w-full <?php echo $column_size; ?> <?php echo $component_data['content_type'] == 'standard' ? 'flex flex-col' : ''; ?> mb-8">
+                <div class="flex-1 wysiwyg">
                   <?php if ( !empty( $component_data['add_icons'] ) ) : ?>
-                    <svg class="block icon icon-<?php echo $item['icon']['svg_icon']; ?> <?php echo !empty( $component_data['center_icon'] ) ? 'mx-auto' : ''; ?> <?php echo $component_data['icon_size']; ?> <?php echo intval( $component_data['icon_size'] ) > 14 ? 'mb-10' : 'mb-8'; ?>"><use xlink:href="#icon-<?php echo $item['icon']['svg_icon']; ?>"></use></svg>
+                    <svg class="block icon icon-<?php echo $item['icon']['svg_icon']; ?> <?php echo !empty( $component_data['center_icon'] ) ? 'mx-auto' : ''; ?> <?php echo $component_data['icon_size']; ?> <?php echo intval( $component_data['icon_size'] ) > 14 ? 'mb-10' : 'mb-5'; ?>"><use xlink:href="#icon-<?php echo $item['icon']['svg_icon']; ?>"></use></svg>
+                  <?php endif; ?>
+
+                  <?php if ( $component_data['content_type'] == 'standard' && !empty( $item['heading']['heading']['text'] ) ) : ?>
+                    <<?php echo $item['heading']['heading']['tag']; ?> class="hdg-3"><?php echo $item['heading']['heading']['text']; ?></<?php echo $item['heading']['heading']['tag']; ?>>
                   <?php endif; ?>
 
                   <?php echo $item['content']; ?>
                 </div>
+
+                <?php if ( $component_data['content_type'] == 'standard' && !empty( $item['link']['url'] ) ) : ?>
+                  <div class="flex-initial mt-8">
+                    <a href="<?php echo $item['link']['url']; ?>" class="btn-secondary" target="<?php echo isset( $item['link']['target'] ) ? $item['link']['target'] : ''; ?>"><?php echo $item['link']['title']; ?></a>
+                  </div>
+                <?php endif; ?>
               </div>
             <?php endforeach; ?>
           <?php endif; ?>

@@ -7,5 +7,16 @@
  */
 
 .hero-banner {
-  min-height: calc( 100vh - var(--topOffset) );
+  min-height: calc( 100dvh - var(--topOffset) );
+
+  &::before {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background: linear-gradient(to top, rgba(0, 0, 0, 0.8), rgba(0, 0, 0, 0));
+    height: 40%;
+    z-index: 10;
+  }
 }

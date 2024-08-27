@@ -66,12 +66,12 @@ if ( $component_data['layout'] == 'image-content' ) {
 
 $content_col_width = 'lg:w-6/12';
 if ( $component_data['sizing'] == 'narrow' || $component_data['sizing'] == 'narrow-content' ) {
-  $content_col_width = 'lg:w-5/12';
+  $content_col_width = 'lg:w-6/12 xl:w-5/12';
 }
 
 $content_col_offset = '';
 if ( $component_data['layout'] == 'content-image' && ( $component_data['sizing'] == 'narrow' || $component_data['sizing'] == 'narrow-content' ) ) {
-  $content_col_offset = 'lg:offset-1';
+  $content_col_offset = 'xl:offset-1';
 }
 
 /**
@@ -85,12 +85,12 @@ if ( $component_data['layout'] == 'content-image' ) {
 
 $image_col_width = 'lg:w-6/12';
 if ( $component_data['sizing'] == 'narrow' ) {
-  $image_col_width = 'lg:w-5/12';
+  $image_col_width = 'lg:w-6/12 xl:w-5/12';
 }
 
 $image_col_offset = '';
 if ( $component_data['layout'] == 'image-content' && $component_data['sizing'] == 'narrow' ) {
-  $image_col_offset = 'lg:offset-1';
+  $image_col_offset = 'xl:offset-1';
 }
 ?>
 
@@ -119,7 +119,7 @@ if ( $component_data['layout'] == 'image-content' && $component_data['sizing'] =
   <div class="container relative z-10">
     <div class="row <?php echo $component_data['align_items']; ?>">
       <div class="col w-full order-2 <?php echo $content_col_order; ?> <?php echo $content_col_width; ?> <?php echo $content_col_offset; ?>">
-        <div class="wysiwyg">
+        <div class="wysiwyg js-fade">
           <?php if ( !empty( $component_data['add_icon'] ) ) : ?>
             <svg class="block icon icon-<?php echo $component_data['icon']['svg_icon']; ?> <?php echo $component_data['icon_size']; ?> <?php echo intval( $component_data['icon_size'] ) > 14 ? 'mb-10' : 'mb-8'; ?> "><use xlink:href="#icon-<?php echo $component_data['icon']['svg_icon']; ?>"></use></svg>
           <?php endif; ?>

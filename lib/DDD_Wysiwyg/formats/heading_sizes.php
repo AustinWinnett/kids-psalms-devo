@@ -1,11 +1,10 @@
 <?php
-if ( get_post_type() == 'post' ) return;
 
 DDD_Wysiwyg()->add_format( array(
   'title'    => 'Heading Sizes',
   'items'  => array(
     array(
-      'title'    => 'Heading Style One : 64px',
+      'title'    => 'Heading Style One : 56px',
       'classes'  => 'hdg-1',
       'selector' => 'p, a, span, li, h1, h2, h3, h4, h5, h6',
       'wrapper'  => false
@@ -17,25 +16,25 @@ DDD_Wysiwyg()->add_format( array(
       'wrapper'  => false
     ),
     array(
-      'title'    => 'Heading Style Three : 36px',
+      'title'    => 'Heading Style Three : 32px',
       'classes'  => 'hdg-3',
       'selector' => 'p, a, span, li, h1, h2, h3, h4, h5, h6',
       'wrapper'  => false
     ),
     array(
-      'title'    => 'Heading Style Four : 30px',
+      'title'    => 'Heading Style Four : 24px',
       'classes'  => 'hdg-4',
       'selector' => 'p, a, span, li, h1, h2, h3, h4, h5, h6',
       'wrapper'  => false
     ),
     array(
-      'title'    => 'Heading Style Five : 24px',
+      'title'    => 'Heading Style Five : 20px',
       'classes'  => 'hdg-5',
       'selector' => 'p, a, span, li, h1, h2, h3, h4, h5, h6',
       'wrapper'  => false
     ),
     array(
-      'title'    => 'Heading Style Six : 18px',
+      'title'    => 'Heading Style Six : 16px',
       'classes'  => 'hdg-6',
       'selector' => 'p, a, span, li, h1, h2, h3, h4, h5, h6',
       'wrapper'  => false

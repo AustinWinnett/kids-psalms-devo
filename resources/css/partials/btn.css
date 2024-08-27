@@ -1,13 +1,71 @@
 .btn {
-  @apply inline-block py-3.5 px-8 rounded-lg bg-form-radio-button-unchecked text-white duration-150;
+  display: inline-block;
+  padding: theme(spacing.3) theme(spacing.5);
+  background-color: theme(colors.brand.secondary);
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: theme(letterSpacing.wider);
+  font-size: 0.875rem;
+  border: 2px solid theme(colors.brand.secondary);
+  font-family: theme(fontFamily.sans);
 
   &:hover {
-    @apply bg-form-radio-button-checked;
+    background-color: transparent;
+  }
+}
+
+.btn-secondary {
+  position: relative;
+  display: inline-block;
+  padding: theme(spacing.3) theme(spacing.5);
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: theme(letterSpacing.wider);
+  font-size: 0.875rem;
+  border-left: 2px solid theme(colors.brand.secondary);
+  z-index: 0;
+  transition: 0.5s ease;
+
+  &::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: theme(colors.brand.secondary);
+    transform: scaleX(0);
+    transform-origin: left;
+    z-index: -1;
+    transition: 0.5s;
+  }
+
+  &:hover {
+    color: theme(colors.brand.dark-gray);
+
+    &::before {
+      transform: scaleX(1);
+    }
+  }
+}
+
+.btn-chevron {
+  display: inline-flex;
+  align-items: center;
+  justify-content: end;
+  text-transform: uppercase;
+  letter-spacing: theme(letterSpacing.wider);
+  font-size: 0.875rem;
+  font-weight: 600;
+  gap: theme(spacing.3);
+
+  &:hover {
+    text-decoration: underline;
   }
 }
 
 .wysiwyg .btn {
-  @apply mt-5;
+  @apply mt-3;
 }
 
 .btn-group {

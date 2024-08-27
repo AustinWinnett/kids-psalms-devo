@@ -1,0 +1,89 @@
+/**
+ * MEC Styles
+ * ----------------------------------------------------------------------------
+ *
+ * About the partials
+ *
+ */
+
+/*
+ * Archive
+ */
+
+.mec-container {
+  margin-top: theme(spacing.16);
+  margin-bottom: theme(spacing.16);
+
+  h1 {
+    @extend .hdg-2;
+    text-align: center;
+    margin-bottom: theme(spacing.8);
+  }
+}
+
+.mec-calendar .mec-calendar-header h2 {
+  @extend .hdg-3;
+  text-transform: none;
+  font-weight: 400;
+}
+
+.mec-calendar .mec-calendar-events-side .mec-table-side-title {
+  @extend .hdg-6;
+  font-weight: 400;
+}
+
+.mec-calendar .mec-event-article .mec-event-time.mec-color {
+  color: theme(colors.brand.dark-gray);
+}
+
+.mec-calendar .mec-event-article .mec-event-title {
+  font-size: 1rem;
+  font-weight: 400;
+  text-transform: none;
+}
+
+
+/*
+ * Single Event
+ */
+
+.mec-single-event .mec-events-event-image img {
+  border-radius: 0;
+}
+
+.mec-wrap .mec-single-title,
+.single-mec-events .mec-wrap.mec-no-access-error h1 {
+  @extend .hdg-2;
+  font-weight: 400;
+  text-align: left;
+  margin-bottom: theme(spacing.5);
+}
+
+.mec-single-event .mec-event-export-module,
+.mec-events-meta-group-countdown,
+.mec-events-meta-group-tags,
+.mec-container .comment-respond,
+.mec-event-social {
+  display: none;
+}
+
+.mec-single-event .mec-frontbox {
+  border: none;
+  background-color: theme(colors.brand.light-gray);
+  border-radius: 0;
+
+  &.mec-color-before i::before {
+    color: theme(colors.brand.primary);
+  }
+
+  a:hover,
+  a.mec-color-hover:hover {
+    color: theme(colors.brand.dark-gray);
+  }
+}
+
+.mec-single-event .mec-event-meta dt, .mec-single-event .mec-event-meta h3, .mec-single-modern .col-md-4 .mec-sponsors-details h3, .mec-sponsors-details .mec-events-single-section-title {
+  @extend .hdg-5;
+  font-weight: 400;
+  text-transform: none;
+}
