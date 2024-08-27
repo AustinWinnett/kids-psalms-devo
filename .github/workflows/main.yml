@@ -18,11 +18,9 @@ jobs:
 
       - name: Install dependencies
         run: npm install
-        working-directory: ./the-village
 
       - name: Run production build
         run: npm run production
-        working-directory: ./the-village
         env:
           CI: true
         shell: bash
@@ -39,7 +37,6 @@ jobs:
         uses: burnett01/rsync-deployments@v3.1
         with:
           switches: -avzr --delete
-          path: ./the-village/
           remote_path: ${{ secrets.SFTP_PATH }}
           remote_host: ${{ secrets.SFTP_HOST }}
           remote_user: ${{ secrets.SFTP_USERNAME }}
