@@ -9,7 +9,7 @@
  * Example of importing modules if needed. Like for scroll magic / gsap
  */
 
-import {gsap} from 'gsap';
+// import {gsap} from 'gsap';
 // import {ScrollTrigger} from 'gsap/ScrollTrigger.js';
 // gsap.registerPlugin( ScrollTrigger );
 ( function( app ) {
@@ -21,20 +21,6 @@ import {gsap} from 'gsap';
     },
     // Fires after common.init, before .finalize and common.finalize
     init: function() {
-      $( '.scripture-callout' ).each( function( key, val ) {
-        const image = $( this ).find( '.image-wrapper--bottom' )[0];
-        const height = $( this ).outerHeight();
-
-        const tl = gsap.timeline( {
-          scrollTrigger: {
-            trigger: $( this ).find( '.row--bottom' ),
-            start: 'top 80%',
-            end: 'bottom 80%',
-            scrub: 0,
-          },
-        } );
-        tl.to( image, {y: '0%', ease: 'linear'}, 0 );
-      } );
     },
     finalize: function() {
     },

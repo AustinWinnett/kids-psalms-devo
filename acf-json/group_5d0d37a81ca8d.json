@@ -1108,6 +1108,60 @@
                     ],
                     "min": "",
                     "max": ""
+                },
+                {
+                    "key": "layout_66f2d929304c7",
+                    "name": "verse_cards",
+                    "label": "Verse Cards",
+                    "display": "block",
+                    "sub_fields": [
+                        {
+                            "key": "field_66f2d9293107a",
+                            "label": "Meta",
+                            "name": "meta",
+                            "aria-label": "",
+                            "type": "clone",
+                            "instructions": "",
+                            "required": false,
+                            "conditional_logic": false,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "clone": [
+                                "group_5d0d37eae4bed"
+                            ],
+                            "prefix_label": 0,
+                            "prefix_name": 0,
+                            "display": "seamless",
+                            "layout": "block"
+                        },
+                        {
+                            "key": "field_66f2d92931709",
+                            "label": "Verse Cards Fields",
+                            "name": "fields",
+                            "aria-label": "",
+                            "type": "clone",
+                            "instructions": "",
+                            "required": false,
+                            "conditional_logic": false,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "clone": [
+                                "group_66f2d8c0cca8e"
+                            ],
+                            "prefix_label": 0,
+                            "prefix_name": 0,
+                            "display": "seamless",
+                            "layout": "block"
+                        }
+                    ],
+                    "min": "",
+                    "max": ""
                 }
             ],
             "min": "",

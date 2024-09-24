@@ -1,6 +1,7 @@
 <?php
 function ddd_get_component_pages() {
 return [
+'Verse Cards',
 'Form Content',
 'Full Page Left Right',
 'Links List',

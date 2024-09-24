@@ -59,7 +59,7 @@ $component_data = ddd_parse_args( $component_data, $defaults );
             </div>
           </div>
 
-          <div class="absolute bottom-0 left-0 z-10 w-6/12 -translate-y-10 aspect-square image-wrapper--bottom">
+          <div class="absolute bottom-0 left-0 z-10 w-6/12 aspect-square image-wrapper--bottom">
             <?php
               ddd_include_component(
                 'fit-image',
