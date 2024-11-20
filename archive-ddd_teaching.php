@@ -41,58 +41,62 @@ usort($books, function($a, $b) {
 
       <div class="w-full col lg:w-2/3">
         <div id="search-results">
-          <?php while (have_posts()) : the_post(); ?>
-            <?php
-              $books = ddd_split_terms( get_the_ID(), 'ddd_teaching_book' );
-              $teacher = ddd_split_terms( get_the_ID(), 'ddd_teaching_teacher' );
-            ?>
-            <div class="p-6 mb-8 border-b-4 bg-brand-light-gray border-brand-secondary">
-              <div class="items-stretch row gap-y-5">
-                <div class="flex-initial w-full md:w-auto md:flex-1 col gap-y-2">
-                  <div class="mb-4 last:mb-0">
-                    <h2 class="hdg-3"><?php echo get_the_title(); ?></h2>
-                  </div>
-
-                  <?php if ( get_field( 'teaching_brief_description' ) ) : ?>
-                    <div class="wysiwyg">
-                      <p class="paragraph-default">
-                        <?php echo get_field( 'teaching_brief_description' ); ?>
-                      </p>
+          <?php if (!have_posts()) : ?>
+            <p>There are currently no teachings matching this criteria.</p>
+          <?php else : ?>
+            <?php while (have_posts()) : the_post(); ?>
+              <?php
+                $books = ddd_split_terms( get_the_ID(), 'ddd_teaching_book' );
+                $teacher = ddd_split_terms( get_the_ID(), 'ddd_teaching_teacher' );
+              ?>
+              <div class="p-6 mb-8 border-b-4 bg-brand-light-gray border-brand-secondary">
+                <div class="items-stretch row gap-y-5">
+                  <div class="flex-initial w-full md:w-auto md:flex-1 col gap-y-2">
+                    <div class="mb-4 last:mb-0">
+                      <h2 class="hdg-3"><?php echo get_the_title(); ?></h2>
                     </div>
-                  <?php endif; ?>
-                </div>
 
-                <div class="flex flex-col justify-between w-full gap-y-4 col md:w-auto">
-                  <div class="flex-initial">
-                    <p class="flex mb-2 text-sm last:mb-0 gap-x-2">
-                      <svg class="icon icon-calendar mt-[3px]"><use xlink:href="#icon-calendar"></use></svg>
-                      <span><?php echo date( 'F j, Y', strtotime( get_the_date() ) ); ?></span>
-                    </p>
-
-                    <?php if ( !empty( get_field( 'teaching_passages' ) ) ) : ?>
-                      <p class="flex mb-2 text-sm last:mb-0 gap-x-2">
-                        <svg class="icon icon-book mt-[3px]"><use xlink:href="#icon-book"></use></svg>
-                        <span><?php echo get_field( 'teaching_passages' ); ?></span>
-                      </p>
-                    <?php endif; ?>
-
-                    <?php if ( !empty( $teacher ) ) : ?>
-                      <p class="flex mb-2 text-sm last:mb-0 gap-x-2">
-                        <svg class="icon icon-user mt-[3px]"><use xlink:href="#icon-user"></use></svg>
-                        <span><?php echo $teacher; ?></span>
-                      </p>
+                    <?php if ( get_field( 'teaching_brief_description' ) ) : ?>
+                      <div class="wysiwyg">
+                        <p class="paragraph-default">
+                          <?php echo get_field( 'teaching_brief_description' ); ?>
+                        </p>
+                      </div>
                     <?php endif; ?>
                   </div>
 
-                  <?php if ( !empty( get_field( 'teaching_video_url' ) ) ) : ?>
+                  <div class="flex flex-col justify-between w-full gap-y-4 col md:w-auto">
                     <div class="flex-initial">
-                      <a href="<?php echo get_field( 'teaching_video_url' ); ?>" class="btn" target="_blank">Watch on Youtube</a>
+                      <p class="flex mb-2 text-sm last:mb-0 gap-x-2">
+                        <svg class="icon icon-calendar mt-[3px]"><use xlink:href="#icon-calendar"></use></svg>
+                        <span><?php echo date( 'F j, Y', strtotime( get_the_date() ) ); ?></span>
+                      </p>
+
+                      <?php if ( !empty( get_field( 'teaching_passages' ) ) ) : ?>
+                        <p class="flex mb-2 text-sm last:mb-0 gap-x-2">
+                          <svg class="icon icon-book mt-[3px]"><use xlink:href="#icon-book"></use></svg>
+                          <span><?php echo get_field( 'teaching_passages' ); ?></span>
+                        </p>
+                      <?php endif; ?>
+
+                      <?php if ( !empty( $teacher ) ) : ?>
+                        <p class="flex mb-2 text-sm last:mb-0 gap-x-2">
+                          <svg class="icon icon-user mt-[3px]"><use xlink:href="#icon-user"></use></svg>
+                          <span><?php echo $teacher; ?></span>
+                        </p>
+                      <?php endif; ?>
                     </div>
-                  <?php endif; ?>
+
+                    <?php if ( !empty( get_field( 'teaching_video_url' ) ) ) : ?>
+                      <div class="flex-initial">
+                        <a href="<?php echo get_field( 'teaching_video_url' ); ?>" class="btn" target="_blank">Watch on Youtube</a>
+                      </div>
+                    <?php endif; ?>
+                  </div>
                 </div>
               </div>
-            </div>
-          <?php endwhile; ?>
+            <?php endwhile; ?>
+          <?php endif; ?>
 
           <?php if ($wp_query->max_num_pages > 1) : ?>
           <nav class="flex items-center justify-center blog__pagination gap-x-8 <?php echo $pagination_top_margin; ?>">

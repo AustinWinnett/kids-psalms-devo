@@ -898,6 +898,26 @@
             "mime_types": ""
         },
         {
+            "key": "field_673dcb57fe5fa",
+            "label": "Generate Bible Books",
+            "name": "global_generate_bible_books",
+            "aria-label": "",
+            "type": "true_false",
+            "instructions": "Generates Bible books for teachings. Do NOT leave this checked.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "message": "",
+            "default_value": 0,
+            "ui": 0,
+            "ui_on_text": "",
+            "ui_off_text": ""
+        },
+        {
             "key": "field_66b127fd9c098",
             "label": "Planting Scripture",
             "name": "global_planting_scripture",
@@ -1059,5 +1079,5 @@
     "description": "",
     "show_in_rest": 0,
     "add_to_components": 0,
-    "modified": 1722886211
+    "modified": 1732103038
 }
