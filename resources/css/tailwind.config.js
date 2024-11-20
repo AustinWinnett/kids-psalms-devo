@@ -9,6 +9,7 @@ module.exports = {
     './base.php',
     './404.php',
     './single-ddd_team.php',
+    './archive-ddd_teaching.php',
     /*
      * Include files that have css classes that need to be rendered
      * Files and folders that don't exist should not be included

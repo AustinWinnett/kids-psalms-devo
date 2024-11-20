@@ -1,0 +1,52 @@
+/**
+ * Teaching Styles
+ * ----------------------------------------------------------------------------
+ *
+ * About the pages
+ *
+ */
+
+.searchandfilter {
+
+  h4 {
+    @extend .hdg-6;
+    padding-top: 0;
+    padding-bottom: 0;
+    margin-bottom: theme(spacing.1);
+  }
+
+  label {
+    width: 100%;
+  }
+
+  input[type="email"],
+  input[type="tel"],
+  input[type="text"],
+  input[type="password"],
+  input[type="number"],
+  input[type="file"],
+  input[type="url"],
+  select,
+  textarea {
+    display: block;
+    width: 100%;
+    @apply block w-full p-4 duration-150 bg-white border border-brand-primary;
+
+    &:focus {
+      outline: none;
+      border-color: theme(colors.brand.secondary);
+    }
+
+    &::placeholder {
+      @apply text-form-placeholder;
+    }
+  }
+
+  select {
+    appearance: none;
+    background-image: url('../img/chevron-down.svg');
+    background-position: 97% center;
+    background-repeat: no-repeat;
+    background-size: 0.7rem;
+  }
+}

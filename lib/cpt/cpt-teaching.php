@@ -42,7 +42,7 @@ if ( ! function_exists('register_teaching_custom_post_type') ) {
       'label'               => 'Teaching',
       'description'         => 'Teaching description',
       'labels'              => $labels,
-      'supports'            => array( 'title', 'page-attributes', 'thumbnail' ),
+      'supports'            => array( 'title', 'page-attributes', 'editor' ),
       // 'taxonomies'          => array( 'category', 'post_tag' ),
       'hierarchical'        => true,
       'public'              => true,
@@ -163,15 +163,15 @@ if ( ! function_exists('register_teaching_taxonomies') ) {
  * Create ACF setting page under CPT menu
  */
 
-// if ( function_exists( 'acf_add_options_sub_page' ) ){
-//   acf_add_options_sub_page(array(
-//     'page_title' => 'Teaching Settings',
-//     'menu_title' => 'Settings',
-//     'menu_slug'  => 'teaching-settings',
-//     'parent'     => 'edit.php?post_type=ddd_teaching',
-//     'capability' => 'edit_posts'
-//   ));
-// }
+if ( function_exists( 'acf_add_options_sub_page' ) ){
+  acf_add_options_sub_page(array(
+    'page_title' => 'Teaching Settings',
+    'menu_title' => 'Settings',
+    'menu_slug'  => 'teaching-settings',
+    'parent'     => 'edit.php?post_type=ddd_teaching',
+    'capability' => 'edit_posts'
+  ));
+}
 
 
 
