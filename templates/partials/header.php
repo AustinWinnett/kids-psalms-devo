@@ -3,9 +3,28 @@
   $primary_menu   = new DDD_Menu( 'primary_navigation' );
 ?>
 <header class="navbar" role="banner">
+  <?php if ( !empty( get_field( 'global_announcement_banner', 'option' )['content'] ) ) : ?>
+    <div class="hidden py-2.5 alert-banner bg-brand-secondary" data-id="<?php echo get_field( 'global_announcement_banner', 'option' )['id']; ?>">
+      <div class="relative flex items-center justify-center px-5">
+        <div class="flex flex-wrap items-center justify-start flex-initial text-left md:text-center md:justify-center gap-y-2 gap-x-5">
+          <div class="w-11/12 text-left lg:flex-1 md:text-center wysiwyg">
+            <?php echo get_field( 'global_announcement_banner', 'option' )['content']; ?>
+          </div>
+
+          <?php if ( !empty( get_field( 'global_announcement_banner', 'option' )['link']['url'] ) ) : ?>
+            <a href="<?php echo get_field( 'global_announcement_banner', 'option' )['link']['url']; ?>" class="btn-secondary" target="<?php echo isset( get_field( 'global_announcement_banner', 'option' )['link']['target'] ) ? get_field( 'global_announcement_banner', 'option' )['link']['target'] : ''; ?>"><?php echo get_field( 'global_announcement_banner', 'option' )['link']['title']; ?></a>
+          <?php endif; ?>
+        </div>
+
+        <button type="button" class="absolute flex-shrink-0 -translate-y-1/2 focus:outline-none top-1/2 right-8 close-alert">
+          <svg class="w-4 h-4 icon icon-close"><use xlink:href="#icon-close"></use></svg>
+        </button>
+      </div>
+    </div>
+  <?php endif; ?>
+
   <div class="container">
     <div class="flex items-center justify-between py-4 lg:py-2 flex-nowrap">
-
       <?php if ( $logo ) : ?>
         <a class="" href="<?php echo esc_url(home_url('/')); ?>">
           <img class="logo logo--header max-w-[150px]" src="<?php echo $logo['url']; ?>" alt="<?php bloginfo('name'); ?>">

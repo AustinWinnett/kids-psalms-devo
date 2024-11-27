@@ -47,6 +47,7 @@ usort($books, function($a, $b) {
             <?php while (have_posts()) : the_post(); ?>
               <?php
                 $books = ddd_split_terms( get_the_ID(), 'ddd_teaching_book' );
+                $series = ddd_split_terms( get_the_ID(), 'ddd_teaching_series' );
                 $teacher = ddd_split_terms( get_the_ID(), 'ddd_teaching_teacher' );
               ?>
               <div class="p-6 mb-8 border-b-4 bg-brand-light-gray border-brand-secondary">
@@ -54,6 +55,9 @@ usort($books, function($a, $b) {
                   <div class="flex-initial w-full md:w-auto md:flex-1 col gap-y-2">
                     <div class="mb-4 last:mb-0">
                       <h2 class="hdg-3"><?php echo get_the_title(); ?></h2>
+                      <?php if ( !empty( $series ) ) : ?>
+                        <p class="mt-2 tag"><?php echo $series; ?></p>
+                      <?php endif; ?>
                     </div>
 
                     <?php if ( get_field( 'teaching_brief_description' ) ) : ?>
@@ -89,7 +93,7 @@ usort($books, function($a, $b) {
 
                     <?php if ( !empty( get_field( 'teaching_video_url' ) ) ) : ?>
                       <div class="flex-initial">
-                        <a href="<?php echo get_field( 'teaching_video_url' ); ?>" class="btn" target="_blank">Watch on Youtube</a>
+                        <a href="<?php echo get_field( 'teaching_video_url' ); ?>" class="btn-secondary" target="_blank">Watch on Youtube</a>
                       </div>
                     <?php endif; ?>
                   </div>

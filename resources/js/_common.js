@@ -40,6 +40,38 @@
         fixedContentPos: false,
       } );
 
+      if ( $( '.navbar .alert-banner' ).length && !localStorage.getItem( $( '.navbar .alert-banner' ).attr( 'data-id' ) + '_alert_banner_dismissed' ) ) {
+        $( '.alert-banner' ).show();
+        const root = document.querySelector( ':root' );
+        const navbarHeight = parseInt( getComputedStyle( document.documentElement ).getPropertyValue( '--navbarHeight' ) );
+        const topOffset = getComputedStyle( document.documentElement ).getPropertyValue( '--topOffset' );
+        const alertBannerHeight = parseInt( $( '.navbar .alert-banner' ).outerHeight() );
+
+        const newNavbarHeight = ( navbarHeight + alertBannerHeight ) + 'px';
+        const newTopOffset = topOffset.slice( 0, -1 ) + ' + ' + alertBannerHeight + 'px)';
+
+        root.style.setProperty( '--navbarHeight', newNavbarHeight );
+        root.style.setProperty( '--topOffset', newTopOffset );
+        root.style.setProperty( '--alertBannerHeight', alertBannerHeight + 'px' );
+      }
+
+      $( '.alert-banner .close-alert' ).on( 'click', function() {
+        const root = document.querySelector( ':root' );
+        const navbarHeight = getComputedStyle( document.documentElement ).getPropertyValue( '--navbarHeight' );
+        const topOffset = getComputedStyle( document.documentElement ).getPropertyValue( '--topOffset' );
+        const alertBannerHeight = getComputedStyle( document.documentElement ).getPropertyValue( '--alertBannerHeight' );
+
+        const newNavbarHeight = ( parseInt( navbarHeight ) - parseInt( alertBannerHeight ) ) + 'px';
+        const newTopOffset = topOffset.replace( ' + ' + parseInt( alertBannerHeight ) + 'px', '' );
+        const alertId = $( '.navbar .alert-banner' ).attr( 'data-id' );
+
+        $( '.alert-banner' ).remove();
+        root.style.setProperty( '--alertBannerHeight', '0px' );
+        root.style.setProperty( '--navbarHeight', newNavbarHeight );
+        root.style.setProperty( '--topOffset', newTopOffset );
+        localStorage.setItem( alertId + '_alert_banner_dismissed', true );
+      } );
+
       function handleMobileChange( event ) {
         /*
          * Remove any inline display values when the screen changes
