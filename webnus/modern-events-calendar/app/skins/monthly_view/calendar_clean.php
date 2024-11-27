@@ -103,6 +103,9 @@ $date_format = get_option('date_format');
                         $event_date = $date_label;
                     }
 
+                    // All Params
+                    $params = MEC_feature_occurrences::param($event->ID, $start_timestamp, '*');
+
                     $event_status = (isset($event->data->meta['mec_event_status']) and trim($event->data->meta['mec_event_status'])) ? $event->data->meta['mec_event_status'] : 'EventScheduled';
                     $event_status = (isset($params['event_status']) and trim($params['event_status']) != '') ? $params['event_status'] : $event_status;
 
@@ -349,6 +352,9 @@ $date_format = get_option('date_format');
 
                         if($midnight_event) $event_date = $this->main->dateify($event, $date_format);
                         else $event_date = $date_label;
+
+                        // All Params
+                        $params = MEC_feature_occurrences::param($event->ID, $start_timestamp, '*');
 
                         $event_status = (isset($event->data->meta['mec_event_status']) and trim($event->data->meta['mec_event_status'])) ? $event->data->meta['mec_event_status'] : 'EventScheduled';
                         $event_status = (isset($params['event_status']) and trim($params['event_status']) != '') ? $params['event_status'] : $event_status;
