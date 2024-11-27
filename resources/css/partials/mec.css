@@ -87,3 +87,32 @@
   font-weight: 400;
   text-transform: none;
 }
+
+.mec-single-event .mec-single-event-location i.mec-sl-location-pin {
+  position: absolute;
+  top: 8px;
+  left: 0;
+
+  &::before {
+    font-size: 24px !important;
+  }
+}
+
+.mec-single-event .mec-event-meta .mec-single-event-location .mec-events-single-section-title.mec-location,
+.mec-single-event .mec-event-meta .mec-single-event-location h6,
+.mec-single-event .mec-event-meta .mec-events-address .mec-address {
+  padding-left: 34px;
+}
+
+.mec-single-event .mec-event-meta .mec-events-address .mec-address {
+  font-size: 14px;
+  color: #8d8d8d;
+}
+
+.mec-wrap .mec-cancellation-reason {
+  margin-bottom: theme(spacing.3);
+}
+
+.mec-wrap .mec-event-article .mec-cancellation-reason {
+  margin-bottom: theme(spacing.1);
+}

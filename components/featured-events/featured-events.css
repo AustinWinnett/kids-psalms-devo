@@ -51,14 +51,27 @@
   }
 
   .mec-event-title {
+    display: flex;
+    flex-wrap: wrap;
     @extend .hdg-3;
     font-weight: 400;
     text-transform: none;
     letter-spacing: 0;
     margin-bottom: 4px;
 
-    a:hover {
-      text-decoration: underline;
+    a {
+      width: 100%;
+      &:hover {
+        text-decoration: underline;
+      }
+    }
+
+    .mec-cancellation-reason {
+      order: -1;
+
+      span {
+        margin: 0;
+      }
     }
   }
 
