@@ -103,10 +103,24 @@ $date_format = get_option('date_format');
                         $event_date = $date_label;
                     }
 
+                    $event_status = (isset($event->data->meta['mec_event_status']) and trim($event->data->meta['mec_event_status'])) ? $event->data->meta['mec_event_status'] : 'EventScheduled';
+                    $event_status = (isset($params['event_status']) and trim($params['event_status']) != '') ? $params['event_status'] : $event_status;
+
+                    $cancellation_reason = get_post_meta($event->ID, 'mec_cancelled_reason', true);
+                    $cancellation_reason = (isset($params['cancelled_reason']) and trim($params['cancelled_reason']) != '') ? $params['cancelled_reason'] : $cancellation_reason;
+
+                    $cancellation_output = '';
+
+                    if(isset($event_status) and $event_status == 'EventCancelled' and isset($cancellation_reason) and !empty($cancellation_reason))
+                    {
+                        $cancellation_output = '<div class="mec-cancellation-reason"><span>'.MEC_kses::element($cancellation_reason).'</span></div>';
+                    }
+
                     // MEC Schema
                     do_action('mec_schema', $event);
 
                     $events_str .= '<article class="'.($this->main->is_expired($event) ? 'mec-past-event ' : '').'mec-event-article '.esc_attr($this->get_event_classes($event)).'">';
+                    $events_str .= $cancellation_output;
                     $events_str .= '<div class="mec-event-image">'.MEC_kses::element($event->data->thumbnails['thumblist']).'</div>';
                     $events_str .= $this->get_label_captions($event);
 
@@ -336,10 +350,24 @@ $date_format = get_option('date_format');
                         if($midnight_event) $event_date = $this->main->dateify($event, $date_format);
                         else $event_date = $date_label;
 
+                        $event_status = (isset($event->data->meta['mec_event_status']) and trim($event->data->meta['mec_event_status'])) ? $event->data->meta['mec_event_status'] : 'EventScheduled';
+                        $event_status = (isset($params['event_status']) and trim($params['event_status']) != '') ? $params['event_status'] : $event_status;
+
+                        $cancellation_reason = get_post_meta($event->ID, 'mec_cancelled_reason', true);
+                        $cancellation_reason = (isset($params['cancelled_reason']) and trim($params['cancelled_reason']) != '') ? $params['cancelled_reason'] : $cancellation_reason;
+
+                        $cancellation_output = '';
+
+                        if(isset($event_status) and $event_status == 'EventCancelled' and isset($cancellation_reason) and !empty($cancellation_reason))
+                        {
+                            $cancellation_output = '<div class="mec-cancellation-reason"><span>'.MEC_kses::element($cancellation_reason).'</span></div>';
+                        }
+
                         // MEC Schema
                         do_action('mec_schema', $event);
 
                         $events_str .= '<article class="'.($this->main->is_expired($event) ? 'mec-past-event ' : '').'mec-event-article '.esc_attr($this->get_event_classes($event)).'">';
+                        $events_str .= $cancellation_output;
                         $events_str .= '<div class="mec-event-image">'.MEC_kses::element($event->data->thumbnails['thumblist']).'</div>';
                         $events_str .= MEC_kses::element($this->get_label_captions($event));
 
