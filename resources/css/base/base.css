@@ -5,7 +5,7 @@
 
 body:not(.component-preview) {
   padding-top: var(--topOffset);
-  @apply font-sans text-brand-dark-gray;
+  @apply font-sans text-brand-text-gray;
 
   &.is-blog-categories-open {
     overflow: hidden;

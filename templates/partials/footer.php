@@ -35,7 +35,7 @@
         <div class="w-1/2 lg:w-3/12 col">
           <?php if ( isset($menu->hasItems) ) : ?>
             <nav class="">
-              <h2 class="mb-3 hdg-3"><?php echo $menu->name; ?></h4>
+              <h2 class="mb-3 hdg-3 text-brand-dark-gray"><?php echo $menu->name; ?></h2>
               <ul>
                 <?php foreach( $menu->items as $menu_item ): ?>
                   <li class="mb-1 last:mb-0">

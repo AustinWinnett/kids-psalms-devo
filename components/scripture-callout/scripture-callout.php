@@ -26,14 +26,14 @@ $component_data = ddd_parse_args( $component_data, $defaults );
 
       <div class="w-full col lg:w-6/12">
         <div class="p-10 text-center bg-brand-light-gray">
-          <svg class="text-4xl icon icon-book"><use xlink:href="#icon-book"></use></svg>
+          <svg class="text-4xl icon icon-book text-brand-dark-gray"><use xlink:href="#icon-book"></use></svg>
 
           <p class="my-4 paragraph-large"><?php echo $component_data['scripture']; ?></p>
 
           <?php if ( !empty( $component_data['scripture_url'] ) ) : ?>
-            <a href="<?php echo $component_data['scripture_url']; ?>" class="hdg-4 hover:underline" target="_blank"><?php echo $component_data['scripture_reference']; ?></a>
+            <a href="<?php echo $component_data['scripture_url']; ?>" class="hdg-4 text-brand-dark-gray hover:underline" target="_blank"><?php echo $component_data['scripture_reference']; ?></a>
           <?php else : ?>
-            <p class="hdg-4"><?php echo $component_data['scripture_reference']; ?></p>
+            <p class="hdg-4 text-brand-dark-gray"><?php echo $component_data['scripture_reference']; ?></p>
           <?php endif; ?>
         </div>
       </div>

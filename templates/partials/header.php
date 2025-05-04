@@ -2,7 +2,7 @@
   $logo = get_field( 'global_logo', 'option' );
   $primary_menu   = new DDD_Menu( 'primary_navigation' );
 ?>
-<header class="navbar" role="banner">
+<header class="navbar text-brand-dark-gray" role="banner">
   <?php if ( !empty( get_field( 'global_announcement_banner', 'option' )['content'] ) ) : ?>
     <div class="hidden py-2.5 alert-banner bg-brand-secondary" data-id="<?php echo get_field( 'global_announcement_banner', 'option' )['id']; ?>">
       <div class="relative flex items-center justify-center px-5">
@@ -27,7 +27,7 @@
     <div class="flex items-center justify-between py-4 lg:py-2 flex-nowrap">
       <?php if ( $logo ) : ?>
         <a class="" href="<?php echo esc_url(home_url('/')); ?>">
-          <img class="logo logo--header max-w-[150px]" src="<?php echo $logo['url']; ?>" alt="<?php bloginfo('name'); ?>">
+          <img class="logo logo--header max-w-[118px] lg:max-w-[150px]" src="<?php echo $logo['url']; ?>" alt="<?php bloginfo('name'); ?>">
         </a>
       <?php endif; ?>
 

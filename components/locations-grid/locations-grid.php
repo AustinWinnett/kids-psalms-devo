@@ -50,12 +50,12 @@ $locations = get_posts( $args );
                 ?>
                 <?php else : ?>
                   <?php if ( file_exists( get_template_directory() . '/assets/img/logo-mark.png' ) ) : ?>
-                    <img src="<?php echo get_template_directory_uri() . '/assets/img/logo-mark.png'; ?>" class="" alt="<?php bloginfo('name'); ?>">
+                    <img src="<?php echo get_template_directory_uri() . '/assets/img/logo-mark.png'; ?>" class="max-w-[100px]" alt="<?php bloginfo('name'); ?>">
                   <?php endif; ?>
                 <?php endif; ?>
               </div>
 
-              <p class="mb-3 hdg-2"><?php echo get_the_title( $location ); ?></p>
+              <p class="mb-3 hdg-2 text-brand-dark-gray"><?php echo get_the_title( $location ); ?></p>
 
               <?php if ( !empty( get_field( 'location_meeting_day', $location ) ) ) : ?>
                 <div class="flex items-start mb-3 gap-x-2 last:mb-0">

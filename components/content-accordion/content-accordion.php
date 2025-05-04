@@ -98,7 +98,7 @@ $add_microdata = isset( $component_data['add_microdata'] ) ? $component_data['ad
                 <button
                   type="button"
                   id="<?php echo $component_id . '-' . $key;?>-button"
-                  class="mb-0 text-base sm:text-lg py-6 px-3 lg:px-6 w-full flex flex-wrap justify-between items-center content-accordion__item-title hover:underline is-icon-<?php echo $component_data['icon_type']; ?>"
+                  class="mb-0 text-base sm:text-lg py-6 px-3 lg:px-6 text-brand-dark-gray w-full flex flex-wrap justify-between items-center content-accordion__item-title hover:underline is-icon-<?php echo $component_data['icon_type']; ?>"
                   data-toggle-class="is-open"
                   data-toggle-group="<?php echo 'accordion-' . $component_id; ?>"
                   data-toggle-target="#<?php echo $component_id . '-' . $key;?>-content"

@@ -45,7 +45,7 @@ $component_data = ddd_parse_args( $component_data, $defaults );
               </div>
 
               <div class="flex-initial">
-                <a href="<?php echo $item['link']['url']; ?>" class="btn-secondary" target="<?php echo isset( $item['link']['target'] ) ? $item['link']['target'] : ''; ?>"><?php echo $item['link']['title']; ?></a>
+                <a href="<?php echo $item['link']['url']; ?>" class="text-white btn-secondary" target="<?php echo isset( $item['link']['target'] ) ? $item['link']['target'] : ''; ?>"><?php echo $item['link']['title']; ?></a>
               </div>
             </div>
           <?php endforeach; ?>

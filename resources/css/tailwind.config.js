@@ -53,10 +53,11 @@ module.exports = {
       white: '#fff',
       brand: {
         'highlight': '#DDDDD',
-        'primary': '#51695C',
+        'primary': '#50685D',
         'secondary': '#E3C567',
         'light-gray': '#F3F3F3', // #e6e6e6
-        'dark-gray': '#34252F',
+        'dark-gray': '#2f4038',
+        'text-gray': '#6E6E6E',
         'scrim': 'rgba(0,0,0,0.8)', // you can use bg-black and bg-opacity-80 as an alternative to a custom scrim color
         'overlay': 'rgba(255,255,255,0.35)', // you can use bg-white and bg-opacity-35 as an alternative to a custom overlay color
       },
@@ -96,7 +97,7 @@ module.exports = {
         '"Noto Color Emoji"',
       ],
       serif: [
-        'Lora',
+        'Mogena',
         'serif',
         '"Apple Color Emoji"',
         '"Segoe UI Emoji"',

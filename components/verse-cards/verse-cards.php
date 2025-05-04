@@ -45,7 +45,7 @@ $component_data = ddd_parse_args( $component_data, $defaults );
           <div class="flex flex-col justify-between h-full p-6 border-b-4 bg-brand-light-gray border-brand-secondary">
             <p><?php echo $verse['verse']; ?></p>
 
-            <p class="mt-5 hdg-5"><?php echo $verse['reference']; ?></p>
+            <p class="mt-5 hdg-5 text-brand-dark-gray"><?php echo $verse['reference']; ?></p>
           </div>
         </div>
       <?php endforeach; ?>

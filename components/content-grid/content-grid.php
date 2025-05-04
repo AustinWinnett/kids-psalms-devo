@@ -130,7 +130,7 @@ if ( $component_data['columns'] == '1' ) {
               <div class="col w-full <?php echo $column_size; ?> <?php echo $component_data['content_type'] == 'standard' ? 'flex flex-col' : ''; ?> mb-8">
                 <div class="flex-1 wysiwyg">
                   <?php if ( !empty( $component_data['add_icons'] ) ) : ?>
-                    <svg class="block icon icon-<?php echo $item['icon']['svg_icon']; ?> <?php echo !empty( $component_data['center_icon'] ) ? 'mx-auto' : ''; ?> <?php echo $component_data['icon_size']; ?> <?php echo intval( $component_data['icon_size'] ) > 14 ? 'mb-10' : 'mb-5'; ?>"><use xlink:href="#icon-<?php echo $item['icon']['svg_icon']; ?>"></use></svg>
+                    <svg class="block icon icon-<?php echo $item['icon']['svg_icon']; ?> text-brand-dark-gray <?php echo !empty( $component_data['center_icon'] ) ? 'mx-auto' : ''; ?> <?php echo $component_data['icon_size']; ?> <?php echo intval( $component_data['icon_size'] ) > 14 ? 'mb-10' : 'mb-5'; ?>"><use xlink:href="#icon-<?php echo $item['icon']['svg_icon']; ?>"></use></svg>
                   <?php endif; ?>
 
                   <?php if ( $component_data['content_type'] == 'standard' && !empty( $item['heading']['heading']['text'] ) ) : ?>

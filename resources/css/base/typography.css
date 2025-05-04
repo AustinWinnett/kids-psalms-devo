@@ -1,7 +1,7 @@
 @font-face {
-    font-family: 'Lora';
-    src: url('../fonts/Lora-Regular.woff2') format('woff2'),
-        url('../fonts/Lora-Regular.woff') format('woff');
+    font-family: 'Mogena';
+    src: url('../fonts/Mogena.woff2') format('woff2'),
+        url('../fonts/Mogena.woff') format('woff');
     font-weight: normal;
     font-style: normal;
     font-display: swap;
@@ -175,12 +175,30 @@
 ) {
   color: theme(colors.white);
 
+  .hdg-1, h1,
+  .hdg-2, h2,
+  .hdg-3, h3,
+  .hdg-4, h4,
+  .hdg-5, h5,
+  .hdg-6, h6,
+  .high-contrast,
+  strong,
+  .btn-text {
+    &:not( [class*="text-"] ) {
+      color: theme(colors.white);
+    }
+  }
+
   .btn {
     color: theme(colors.brand.dark-gray);
 
     &:hover {
       color: theme(colors.white);
     }
+  }
+
+  .btn-secondary {
+    color: theme(colors.white);
   }
 
   a:not([class*="hdg-"], [class*="paragraph-"], [class*="btn"]) {
@@ -212,6 +230,20 @@
   & > *:last-child {
     &:not([class*="mb-"]) {
       margin-bottom: 0 !important;
+    }
+  }
+
+  .hdg-1, h1,
+  .hdg-2, h2,
+  .hdg-3, h3,
+  .hdg-4, h4,
+  .hdg-5, h5,
+  .hdg-6, h6,
+  .high-contrast,
+  strong,
+  .btn-text {
+    &:not( [class*="text-"] ) {
+      color: theme(colors.brand.dark-gray);
     }
   }
 

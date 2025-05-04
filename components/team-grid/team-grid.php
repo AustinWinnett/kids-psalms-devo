@@ -53,7 +53,7 @@ $members = get_posts( $args );
     <div class="justify-center row">
       <div class="w-full col xl:w-10/12">
         <?php if ( !empty( $component_data['heading']['text'] ) ) : ?>
-          <<?php echo $component_data['heading']['tag']; ?> class="mb-8 hdg-3 js-fade"><?php echo $component_data['heading']['text']; ?></<?php echo $component_data['heading']['tag']; ?>>
+          <<?php echo $component_data['heading']['tag']; ?> class="mb-8 hdg-3 js-fade text-brand-dark-gray"><?php echo $component_data['heading']['text']; ?></<?php echo $component_data['heading']['tag']; ?>>
         <?php endif; ?>
 
         <div class="row -mb-gutter-full js-fade-group">
@@ -74,7 +74,7 @@ $members = get_posts( $args );
                     ?>
                   </div>
 
-                  <p class="hdg-4 group-hover:underline"><?php echo get_the_title( $member ); ?></p>
+                  <p class="hdg-4 group-hover:underline text-brand-dark-gray"><?php echo get_the_title( $member ); ?></p>
 
                   <?php if ( get_field( 'team_member_position', $member ) ) : ?>
                     <p class="mt-2 hdg-6"><?php echo get_field( 'team_member_position', $member ); ?></p>
@@ -104,7 +104,7 @@ $members = get_posts( $args );
 
                     <div class="w-full col lg:w-1/2">
                       <div class="mb-6">
-                        <p class="hdg-4"><?php echo get_the_title( $member ); ?></p>
+                        <p class="hdg-4 text-brand-dark-gray"><?php echo get_the_title( $member ); ?></p>
 
                         <?php if ( get_field( 'team_member_position', $member ) ) : ?>
                           <p class="mt-2 hdg-6"><?php echo get_field( 'team_member_position', $member ); ?></p>
